@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 565,
-    "timeDay": 467,
-    "timeWeek": 457,
-    "timeMonth": 475,
-    "timeYear": 565,
+    "time": 564,
+    "timeDay": 471,
+    "timeWeek": 466,
+    "timeMonth": 466,
+    "timeYear": 564,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/jornadagoserver.onrender.com.ico",
     "slug": "jornada-go-server",
     "status": "up",
-    "uptime": "99.87%",
+    "uptime": "99.88%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.87%",
-    "time": 33141,
-    "timeDay": 36098,
-    "timeWeek": 40483,
-    "timeMonth": 32427,
-    "timeYear": 33141,
+    "uptimeYear": "99.88%",
+    "time": 33320,
+    "timeDay": 49119,
+    "timeWeek": 40889,
+    "timeMonth": 34059,
+    "timeYear": 33320,
     "dailyMinutesDown": {
       "2026-10-14": 155
     }
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 135,
-    "timeDay": 162,
-    "timeWeek": 164,
-    "timeMonth": 142,
+    "timeDay": 145,
+    "timeWeek": 167,
+    "timeMonth": 141,
     "timeYear": 137,
     "dailyMinutesDown": {}
   }
