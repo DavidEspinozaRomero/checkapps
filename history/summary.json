@@ -22,19 +22,20 @@
     "url": "https://jornadagoserver.onrender.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/jornadagoserver.onrender.com.ico",
     "slug": "jornada-go-server",
-    "status": "down",
-    "uptime": "99.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.89%",
-    "time": 33712,
-    "timeDay": 23200,
-    "timeWeek": 37945,
-    "timeMonth": 34971,
-    "timeYear": 33712,
+    "status": "up",
+    "uptime": "99.76%",
+    "uptimeDay": "86.63%",
+    "uptimeWeek": "98.09%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "99.76%",
+    "time": 33803,
+    "timeDay": 29855,
+    "timeWeek": 38525,
+    "timeMonth": 35227,
+    "timeYear": 33803,
     "dailyMinutesDown": {
-      "2026-10-14": 155
+      "2026-10-14": 155,
+      "2026-12-18": 193
     }
   },
   {
