@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 545,
-    "timeDay": 439,
-    "timeWeek": 449,
-    "timeMonth": 426,
-    "timeYear": 545,
+    "time": 543,
+    "timeDay": 383,
+    "timeWeek": 457,
+    "timeMonth": 422,
+    "timeYear": 543,
     "dailyMinutesDown": {}
   },
   {
@@ -24,15 +24,15 @@
     "slug": "jornada-go-server",
     "status": "up",
     "uptime": "99.76%",
-    "uptimeDay": "86.63%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "98.09%",
     "uptimeMonth": "99.56%",
     "uptimeYear": "99.76%",
-    "time": 33806,
-    "timeDay": 25849,
-    "timeWeek": 38084,
-    "timeMonth": 34852,
-    "timeYear": 33806,
+    "time": 33753,
+    "timeDay": 28216,
+    "timeWeek": 37297,
+    "timeMonth": 34605,
+    "timeYear": 33753,
     "dailyMinutesDown": {
       "2026-10-14": 155,
       "2026-12-18": 193
@@ -50,10 +50,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 136,
-    "timeDay": 94,
-    "timeWeek": 145,
-    "timeMonth": 143,
-    "timeYear": 136,
+    "timeDay": 159,
+    "timeWeek": 159,
+    "timeMonth": 142,
+    "timeYear": 137,
     "dailyMinutesDown": {}
   }
 ]
